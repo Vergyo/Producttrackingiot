@@ -1,0 +1,28 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-11-19T00:22:39.821Z",
+    "data": {
+      "type": "GENESIS",
+      "message": "Product Tracking blockchain ledger started"
+    },
+    "previousHash": "0",
+    "hash": "8a87b8a5d858fbdec5eac5d065b1352fd453d6f967171a959a92f8376b1b0114"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-11-19T01:53:06.180Z",
+    "data": {
+      "type": "PRODUCT_TRACKING_UPDATE",
+      "productId": "PRD-1001",
+      "productName": "Fresh Milk 1L",
+      "location": "Customer Destination, Jakarta",
+      "status": "Delivered",
+      "temperatureC": 4.6,
+      "deviceId": "product-sensor-001",
+      "eventTimestamp": "2026-11-19T01:53:05.973Z"
+    },
+    "previousHash": "8a87b8a5d858fbdec5eac5d065b1352fd453d6f967171a959a92f8376b1b0114",
+    "hash": "bac344643eff3ca5751dc804dae35a46a618bd019fd3da3b0917fe6fc8ef13a3"
+  }
+]

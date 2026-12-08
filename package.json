@@ -1,0 +1,18 @@
+{
+  "name": "product-tracking-iot",
+  "version": "1.0.0",
+  "description": "IoT Product Tracking using MQTT and SHA256",
+  "main": "processor.js",
+  "scripts": {
+    "sensor": "node sensor.js",
+    "processor": "node processor.js",
+    "subscriber": "node subscriber.js"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.30.0",
+    "i": "^0.3.7",
+    "npm": "^12.2.3"
+  }
+}
